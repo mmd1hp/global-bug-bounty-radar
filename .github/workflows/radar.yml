@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '27 6 * * *'
   workflow_dispatch:
+    inputs:
+      news_date:
+        description: Optional date of a reviewed digest in news/
+        type: string
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -21,8 +26,27 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m unittest -v
       - run: python radar.py --publish
+        if: inputs.news_date == ''
         env:
           DISCORD_WEBHOOKS: ${{ secrets.DISCORD_WEBHOOKS }}
+      - name: Send reviewed news digest
+        if: inputs.news_date != ''
+        shell: python
+        env:
+          NEWS_DATE: ${{ inputs.news_date }}
+          DISCORD_WEBHOOKS: ${{ secrets.DISCORD_WEBHOOKS }}
+        run: |
+          import sys, os, json
+          from datetime import date
+          from pathlib import Path
+          sys.path.insert(0, os.getcwd())
+          from radar import STATE, publish
+          day = date.fromisoformat(os.environ["NEWS_DATE"]).isoformat()
+          content = Path("news", day + ".md").read_text(encoding="utf8")
+          state = json.loads(STATE.read_text(encoding="utf8"))
+          key = day + "-news"
+          publish({"weekly-report":[content]}, state, key)
+          assert "weekly-report" in state["sent"][key], "Missing delivery receipt"
       - if: always()
         run: |
           git config user.name radar-bot
