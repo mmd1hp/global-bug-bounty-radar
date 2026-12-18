@@ -1,0 +1,75 @@
+{
+  "weeks": 16,
+  "weights": {
+    "growth": 20,
+    "relevance": 20,
+    "independence": 15,
+    "novelty": 15,
+    "impact": 10,
+    "disclosure": 10,
+    "activity": 5,
+    "freshness": 5
+  },
+  "sources": [
+    [
+      "GitHub Advisory Database",
+      "advisory",
+      "https://api.github.com/advisories?per_page=100&sort=published&direction=desc"
+    ],
+    [
+      "Intigriti",
+      "platform",
+      "https://www.intigriti.com/researchers/blog/feed"
+    ],
+    [
+      "PortSwigger",
+      "research",
+      "https://portswigger.net/research/rss"
+    ],
+    [
+      "Trail of Bits",
+      "research",
+      "https://blog.trailofbits.com/feed/"
+    ],
+    [
+      "Project Zero",
+      "research",
+      "https://googleprojectzero.blogspot.com/feeds/posts/default?alt=rss"
+    ],
+    [
+      "arXiv",
+      "research",
+      "https://rss.arxiv.org/rss/cs.CR"
+    ],
+    [
+      "HackerOne",
+      "disclosed",
+      "https://raw.githubusercontent.com/reddelexc/hackerone-reports/master/data.csv"
+    ],
+    [
+      "CycloneDX",
+      "tool",
+      "CycloneDX/cyclonedx-python"
+    ],
+    [
+      "MobSF",
+      "tool",
+      "MobSF/Mobile-Security-Framework-MobSF"
+    ],
+    [
+      "OWASP ZAP",
+      "tool",
+      "zaproxy/zaproxy"
+    ],
+    [
+      "YesWeHack",
+      "policy",
+      "https://api.yeswehack.com/programs"
+    ],
+    [
+      "CISA KEV",
+      "kev",
+      "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+    ]
+  ]
+}

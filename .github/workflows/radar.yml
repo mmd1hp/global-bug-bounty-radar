@@ -1,0 +1,34 @@
+name: Bug Bounty Radar
+on:
+  schedule:
+    - cron: '27 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bounty-history
+  cancel-in-progress: false
+jobs:
+  report:
+    if: github.event.repository.private == false && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -v
+      - run: python radar.py --publish
+        env:
+          DISCORD_WEBHOOKS: ${{ secrets.DISCORD_WEBHOOKS }}
+      - if: always()
+        run: |
+          git config user.name radar-bot
+          git config user.email radar@users.noreply.github.com
+          git add --ignore-errors -- history.json weekly.md || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Update bounty intelligence"
+            git push
+          fi
