@@ -1,6 +1,6 @@
 # Bug Bounty Radar · week ending 2026-12-17
 
-123 dated observations. Growth uses two fully observed weeks. Rankings are research signals.
+124 dated observations. Growth uses two fully observed weeks. Rankings are research signals.
 
 ## bugbounty-news
 
@@ -34,7 +34,7 @@ No qualifying observations.
 
 ## hacking-tools
 
-2026-12-14 · OWASP ZAP · zaproxy w2026-12-14 <https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-14> · The ZAP by Checkmarx Core project · license Apache-2.0 · 16527 stars · hardware unknown
+2026-12-14 · OWASP ZAP · zaproxy w2026-12-14 <https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-14> · The ZAP by Checkmarx Core project · license Apache-2.0 · 16536 stars · hardware unknown
 
 ## security-research
 
