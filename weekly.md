@@ -34,7 +34,7 @@ No qualifying observations.
 
 ## hacking-tools
 
-2026-12-14 · OWASP ZAP · zaproxy w2026-12-14 <https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-14> · The ZAP by Checkmarx Core project · license Apache-2.0 · 16536 stars · hardware unknown
+2026-12-14 · OWASP ZAP · zaproxy w2026-12-14 <https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-14> · The ZAP by Checkmarx Core project · license Apache-2.0 · 16547 stars · hardware unknown
 
 ## security-research
 
