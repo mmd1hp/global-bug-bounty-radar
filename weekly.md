@@ -1,10 +1,12 @@
-# Bug Bounty Radar · week ending 2026-12-17
+# Bug Bounty Radar · week ending 2026-12-24
 
-124 dated observations. Growth uses two fully observed weeks. Rankings are research signals.
+524 dated observations. Growth uses two fully observed weeks. Rankings are research signals.
 
 ## bugbounty-news
 
-No qualifying observations.
+2026-12-24 · YesWeHack · VFS Global Bug Bounty Program · scopes_count 27 → 28 <https://yeswehack.com/programs/vfs-global-bug-bounty-program>
+
+2026-12-21 · YesWeHack · VFS Global Bug Bounty Program · scopes_count 26 → 27 <https://yeswehack.com/programs/vfs-global-bug-bounty-program>
 
 ## disclosed-reports
 
@@ -12,7 +14,9 @@ No qualifying observations.
 
 ## scope-updates
 
-No qualifying observations.
+2026-12-24 · YesWeHack · VFS Global Bug Bounty Program · scopes_count 27 → 28 <https://yeswehack.com/programs/vfs-global-bug-bounty-program>
+
+2026-12-21 · YesWeHack · VFS Global Bug Bounty Program · scopes_count 26 → 27 <https://yeswehack.com/programs/vfs-global-bug-bounty-program>
 
 ## new-programs
 
@@ -20,47 +24,57 @@ No qualifying observations.
 
 ## new-vulnerabilities
 
-Use After Free · 33.3/100 · 5 mentions · change unknown · low confidence. 2026-12-12 · GitHub Advisory Database · Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability <https://github.com/advisories/GHSA-g8h8-gjm6-rcx9> · Use After Free · high severity
+Improper Control of Generation of Code · 31.0/100 · 5 mentions · change unknown · low confidence. 2026-12-22 · GitHub Advisory Database · OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup <https://github.com/advisories/GHSA-5mrc-77hj-xjxv> · cloud · Improper Neutralization of Argument Delimiters in a Command, Improper Control of Generation of Code · high severity
 
-Improper Limitation of a Pathname to a Restricted Directory · 32.1/100 · 9 mentions · change unknown · low confidence. 2026-12-16 · GitHub Advisory Database · MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write <https://github.com/advisories/GHSA-qc22-rmgc-vg94> · API · Improper Limitation of a Pathname to a Restricted Directory · critical severity
+Protection Mechanism Failure · 31.0/100 · 4 mentions · change unknown · low confidence. 2026-12-18 · GitHub Advisory Database · TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering <https://github.com/advisories/GHSA-r86g-382c-jjp2> · Improper Access Control, Protection Mechanism Failure, Server-Side Request Forgery · high severity
 
-Improper Encoding or Escaping of Output · 32.1/100 · 1 mentions · change unknown · low confidence. 2026-12-16 · GitHub Advisory Database · Vite: Network-exposed development server permits remote code execution <https://github.com/advisories/GHSA-p4f5-76q4-ffq7> · Improper Encoding or Escaping of Output · critical severity
+Deserialization of Untrusted Data · 31.0/100 · 3 mentions · change unknown · low confidence. 2026-12-21 · GitHub Advisory Database · numcodecs: Arbitrary code execution when decoding data with the Pickle codec <https://github.com/advisories/GHSA-jqc8-qjfv-5m6r> · Deserialization of Untrusted Data · high severity
 
-Missing Authorization · 31.0/100 · 7 mentions · change unknown · low confidence. 2026-12-15 · GitHub Advisory Database · Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication <https://github.com/advisories/GHSA-m4jg-6w3q-gm86> · AI, API · Cross-Site Request Forgery, Missing Authorization · medium severity
+External Control of File Name or Path · 31.0/100 · 3 mentions · change unknown · low confidence. 2026-12-18 · GitHub Advisory Database · plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories <https://github.com/advisories/GHSA-w2xj-4v44-6rqr> · Improper Limitation of a Pathname to a Restricted Directory, External Control of File Name or Path · high severity
 
 ## emerging-techniques
 
-No qualifying observations.
+2026-12-24 · arXiv · CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework <https://arxiv.org/abs/2612.38109>
+
+2026-12-24 · arXiv · Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access <https://arxiv.org/abs/2612.38273>
+
+2026-12-24 · arXiv · Interpretable Security Analysis of Agent Skills <https://arxiv.org/abs/2605.00314>
+
+2026-12-24 · arXiv · Measuring LLM Agent Defenses by Layer: Layer-Resolved Measurement and Envelope-LLM-Agent Tri-Layer Framework <https://arxiv.org/abs/2611.23844> · AI
 
 ## hacking-tools
 
-2026-12-14 · OWASP ZAP · zaproxy w2026-12-14 <https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-14> · The ZAP by Checkmarx Core project · license Apache-2.0 · 16547 stars · hardware unknown
+2026-12-23 · OWASP ZAP · zaproxy w2026-12-23 <https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-23> · The ZAP by Checkmarx Core project · license Apache-2.0 · 16571 stars · hardware unknown
 
 ## security-research
 
-2026-12-17 · PortSwigger · What damage can you do with response header injection? <https://portswigger.net/research/response-header-injection>
+2026-12-24 · arXiv · FlexShark: Maliciously Secure Mixed-Bitwidth Transformer Inference with Efficient Modulus Conversion <https://arxiv.org/abs/2612.27818>
 
-2026-12-12 · PortSwigger · Pwned as intended: weaponizing documentation at scale <https://portswigger.net/research/pwned-as-intended>
+2026-12-24 · arXiv · FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation <https://arxiv.org/abs/2612.37731> · AI
 
-2026-12-11 · PortSwigger · DOM Invader v3 <https://portswigger.net/research/dom-invader-v3>
+2026-12-24 · arXiv · Fast Quantum Algorithms for Collision Finding Require Exponential Memory <https://arxiv.org/abs/2612.37740>
+
+2026-12-24 · arXiv · More Re-Executions Do Not Fix a Topic-Level Threshold: Verifying Nondeterministic AI Workflows Without a Trusted Coordinator <https://arxiv.org/abs/2609.10601> · AI
 
 ## cve-alerts
 
-2026-12-17 · GitHub Advisory Database · baserCMS Admin API SQL injection via unvalidated query conditions <https://github.com/advisories/GHSA-w8m6-r35w-9xrq> · API · Improper Neutralization of Special Elements used in an SQL Command · high severity
+2026-12-23 · CISA KEV · Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability <https://www.cve.org/CVERecord?id=CVE-2026-156442> · CWE-89
 
-2026-12-17 · GitHub Advisory Database · fulgur denial of service via quadratic style processing <https://github.com/advisories/GHSA-v8x5-rchq-jr47> · Uncontrolled Resource Consumption, Asymmetric Resource Consumption (Amplification), Inefficient Algorithmic Complexity · high severity
+2026-12-23 · CISA KEV · Quantum CatDV Server Missing Authentication for Critical Function Vulnerability <https://www.cve.org/CVERecord?id=CVE-2026-156441> · CWE-306
 
-2026-12-17 · GitHub Advisory Database · AVideo: SSRF in encoder URL fetch after incomplete fix <https://github.com/advisories/GHSA-fr98-mjq9-7jmj> · Server-Side Request Forgery · medium severity
+2026-12-23 · CISA KEV · Six Apart Movable Type OS Command Injection Vulnerability <https://www.cve.org/CVERecord?id=CVE-2026-125615> · CWE-78
 
-2026-12-17 · GitHub Advisory Database · Graby: Stored cross-site scripting via ineffective HTML sanitization <https://github.com/advisories/GHSA-rhpm-4qpj-gpx6> · web · Improper Neutralization of Input During Web Page Generation · medium severity
+2026-12-23 · CISA KEV · Six Apart Movable Type Observable Discrepancy Vulnerability <https://www.cve.org/CVERecord?id=CVE-2026-144980> · CWE-203
 
 ## ai-security
 
-2026-12-15 · GitHub Advisory Database · network-ai: APSAdapter fail-open signature verification enables privilege escalation <https://github.com/advisories/GHSA-3jf7-33vc-hgf4> · AI · Improper Verification of Cryptographic Signature · high severity
+2026-12-24 · arXiv · FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation <https://arxiv.org/abs/2612.37731> · AI
 
-2026-12-15 · GitHub Advisory Database · Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication <https://github.com/advisories/GHSA-m4jg-6w3q-gm86> · AI, API · Cross-Site Request Forgery, Missing Authorization · medium severity
+2026-12-24 · arXiv · More Re-Executions Do Not Fix a Topic-Level Threshold: Verifying Nondeterministic AI Workflows Without a Trusted Coordinator <https://arxiv.org/abs/2609.10601> · AI
 
-2026-12-11 · GitHub Advisory Database · OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field <https://github.com/advisories/GHSA-5j8x-q7q6-58j5> · AI · Improper Input Validation, Improper Limitation of a Pathname to a Restricted Directory, External Control of File Name or Path · medium severity
+2026-12-24 · arXiv · Putting Words in the Model's Mouth: Checking LLM Transcripts <https://arxiv.org/abs/2612.37918> · AI
+
+2026-12-24 · arXiv · Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems <https://arxiv.org/abs/2612.37946> · AI
 
 ## early-signals
 
@@ -68,10 +82,10 @@ No qualifying observations.
 
 ## worth-learning
 
-Practice in an authorized lab — Trace how the local demo represents a signed-in session using browser developer tools. Use your own OWASP Juice Shop. Beginner, basic HTTP, about 20 minutes. https://owasp.org/www-project-juice-shop/
+Practice in an authorized lab — Map the data fields in one normal local API request and response. Use your own OWASP Juice Shop. Beginner, basic HTTP, about 20 minutes. https://owasp.org/www-project-juice-shop/
 
-Monitor closely — Use After Free · 33.3/100 · 5 mentions · change unknown · low confidence. 2026-12-12 · GitHub Advisory Database · Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability <https://github.com/advisories/GHSA-g8h8-gjm6-rcx9> · Use After Free · high severity
+Monitor closely — Improper Control of Generation of Code · 31.0/100 · 5 mentions · change unknown · low confidence. 2026-12-22 · GitHub Advisory Database · OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup <https://github.com/advisories/GHSA-5mrc-77hj-xjxv> · cloud · Improper Neutralization of Argument Delimiters in a Command, Improper Control of Generation of Code · high severity
 
-Monitor closely — Improper Limitation of a Pathname to a Restricted Directory · 32.1/100 · 9 mentions · change unknown · low confidence. 2026-12-16 · GitHub Advisory Database · MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write <https://github.com/advisories/GHSA-qc22-rmgc-vg94> · API · Improper Limitation of a Pathname to a Restricted Directory · critical severity
+Monitor closely — Protection Mechanism Failure · 31.0/100 · 4 mentions · change unknown · low confidence. 2026-12-18 · GitHub Advisory Database · TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering <https://github.com/advisories/GHSA-r86g-382c-jjp2> · Improper Access Control, Protection Mechanism Failure, Server-Side Request Forgery · high severity
 
-Monitor closely — Improper Encoding or Escaping of Output · 32.1/100 · 1 mentions · change unknown · low confidence. 2026-12-16 · GitHub Advisory Database · Vite: Network-exposed development server permits remote code execution <https://github.com/advisories/GHSA-p4f5-76q4-ffq7> · Improper Encoding or Escaping of Output · critical severity
+Monitor closely — Deserialization of Untrusted Data · 31.0/100 · 3 mentions · change unknown · low confidence. 2026-12-21 · GitHub Advisory Database · numcodecs: Arbitrary code execution when decoding data with the Pickle codec <https://github.com/advisories/GHSA-jqc8-qjfv-5m6r> · Deserialization of Untrusted Data · high severity
