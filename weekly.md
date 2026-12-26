@@ -44,7 +44,7 @@ External Control of File Name or Path · 31.0/100 · 3 mentions · change unknow
 
 ## hacking-tools
 
-2026-12-23 · OWASP ZAP · zaproxy w2026-12-23 <https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-23> · The ZAP by Checkmarx Core project · license Apache-2.0 · 16571 stars · hardware unknown
+2026-12-23 · OWASP ZAP · zaproxy w2026-12-23 <https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-23> · The ZAP by Checkmarx Core project · license Apache-2.0 · 16576 stars · hardware unknown
 
 ## security-research
 
