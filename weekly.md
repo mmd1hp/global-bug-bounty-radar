@@ -1,6 +1,6 @@
 # Bug Bounty Radar · week ending 2026-12-24
 
-524 dated observations. Growth uses two fully observed weeks. Rankings are research signals.
+523 dated observations. Growth uses two fully observed weeks. Rankings are research signals.
 
 ## bugbounty-news
 
@@ -44,7 +44,7 @@ External Control of File Name or Path · 31.0/100 · 3 mentions · change unknow
 
 ## hacking-tools
 
-2026-12-23 · OWASP ZAP · zaproxy w2026-12-23 <https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-23> · The ZAP by Checkmarx Core project · license Apache-2.0 · 16605 stars · hardware unknown
+2026-12-23 · OWASP ZAP · zaproxy w2026-12-23 <https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-23> · The ZAP by Checkmarx Core project · license Apache-2.0 · 16612 stars · hardware unknown
 
 ## security-research
 
